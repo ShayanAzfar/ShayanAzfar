@@ -11,7 +11,7 @@
 ### 🔗 Connect with Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/shayan-azfar/" target="_blank">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:shayan.azfar.official@gmail.com">
@@ -20,7 +20,7 @@
   <a href="https://pantheonsite.io" target="_blank">
     <img src="https://shields.io" alt="Portfolio" />
   </a>
-  <a href="https://github.com/ShayanAzfar" target="_blank">
+  <a href="https://github.com" target="_blank">
     <img src="https://shields.io" alt="GitHub" />
   </a>
 </p>
@@ -72,7 +72,7 @@
 | 2 | **[EggX Platform (ASN Healthcare)](https://eggx.pk)** | Commercial digital egg trading & supply-chain website built for ASN Healthcare (`eggx.pk`) | HTML, CSS, JavaScript |
 | 3 | **[Kurz Split-Bill](https://github.com)** | Full-stack restaurant bill-splitter, debt simplifier, budget tracker, and CSV/analytics web app | Kurz, SQLite, HTML, CSS |
 | 4 | **[Asteroid Runner](https://github.com)** | Retro pixel-art endless runner with power-ups, unlockable skins/outfits, and a live global Top 5 leaderboard | HTML5 Canvas, JS, MongoDB, Vercel |
-| 5 | **[Dark Theme Ecommerce Store](https://github.com/ShayanAzfar/Dark-Theme-Ecommerce-Store---3am)** | Full-featured dark-mode storefront with category filtering, persistent cart, checkout flow, and order tracking | HTML, CSS, JavaScript |
+| 5 | **[Dark Theme Ecommerce Store](https://github.com)** | Full-featured dark-mode storefront with category filtering, persistent cart, checkout flow, and order tracking | HTML, CSS, JavaScript |
 | 6 | **[HealScout](https://github.com)** | Healthcare symptom search and nearby clinic/hospital finder web platform | HTML, CSS, JavaScript |
 | 7 | **[HILTS Logistics Website](https://github.com)** | Multi-page corporate website built for Hilts Integrated Logistics Company Limited | HTML, CSS, JavaScript, PHP |
 | 8 | **[StoreDev Ecommerce](https://github.com)** | Responsive multi-product e-commerce store with dynamic cart management | HTML, CSS, JavaScript |
