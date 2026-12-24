@@ -3,7 +3,7 @@
 <h3 align="center">🎓 Pre-Engineering Student at Aga Khan Higher Secondary School (AKHSS), Karachi</h3>
 <h3 align="center">💡 Passionate about building full-stack commercial web apps, browser games, and clean user interfaces.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shayanazfar&label=Profile%20views&color=0e75b6&style=flat" alt="shayanazfar" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=shayan-azfar&label=Profile%20views&color=0e75b6&style=flat" alt="shayanazfar" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shayanazfar" alt="shayanazfar" /></a> </p>
 
