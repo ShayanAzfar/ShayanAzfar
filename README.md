@@ -11,7 +11,7 @@
 ### 🔗 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com" target="_blank">
+  <a href="https://www.linkedin.com/in/shayan-azfar/" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:shayan.azfar.official@gmail.com">
