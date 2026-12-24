@@ -1,96 +1,34 @@
-<h1 align="left">👋 Hi there, I'm Shayan Azfar</h1>
+<h1 align="center">👋 Hi there, I'm Shayan Azfar</h1>
+<h3 align="center">🚀 MERN Stack Developer | Web Developer | Graphic Designer</h3>
+<h3 align="center">🎓 Pre-Engineering Student at Aga Khan Higher Secondary School (AKHSS), Karachi</h3>
+<h3 align="center">💡 Passionate about building full-stack commercial web apps, browser games, and clean user interfaces.</h3>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=shayanazfar&label=Profile%20views&color=0e75b6&style=flat" alt="shayanazfar" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shayanazfar" alt="shayanazfar" /></a> </p>
+
+- 🌐 Full-stack B2B bulk egg 🥚 ordering & order-tracking web app for commercial buyers (barakah-eggs-website.vercel.app) [Barakah Eggs Website](https://barakah-eggs-website.vercel.app/main.html)
+
+- 📈 Commercial digital egg 🥚 trading & supply-chain website built for ASN Healthcare (eggx.pk) [EggX Platform (ASN Healthcare)](https://eggx.pk/)
+
+- 💼 Multi-page corporate website built for Hilts Integrated Logistics Company Limited [HILTS Logistics Website](https://shayanazfar.github.io/HILTS-logistics-Company-Website/)
+
+- 👨‍💻 All of my projects are available at [https://github.com/ShayanAzfar?tab=repositories](https://github.com/ShayanAzfar?tab=repositories)
+
+- 📫 How to reach me **shayan.azfar.official@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
 <p align="left">
-  🚀 <b>MERN Stack Developer | Web Developer | Graphic Designer</b><br/>
-  🎓 Pre-Engineering Student at Aga Khan Higher Secondary School (AKHSS), Karachi<br/>
-  💡 Passionate about building full-stack commercial web apps, browser games, and clean user interfaces.
+<a href="https://linkedin.com/in/shayan-azfar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shayan-azfar" height="30" width="40" /></a>
+<a href="https://instagram.com/sh4yan.azfar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sh4yan.azfar" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/shayanazfayt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="shayanazfayt" height="30" width="40" /></a>
 </p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
 
-### 🔗 Connect with Me
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shayanazfar&show_icons=true&locale=en&layout=compact" alt="shayanazfar" /></p>
 
-<p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shayan.azfar.official@gmail.com">
-    <img src="https://shields.io" alt="Gmail" />
-  </a>
-  <a href="https://pantheonsite.io" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" alt="GitHub" />
-  </a>
-</p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shayanazfar&show_icons=true&locale=en" alt="shayanazfar" /></p>
 
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://vercel.app" alt="Shayan Azfar's GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Most Used Languages" />
-</p>
-
----
-
-### 🔥 Streak Stats
-
-<p align="left">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="MongoDB" />
-  <img src="https://shields.io" alt="Express.js" />
-  <img src="https://shields.io" alt="Node.js" />
-  <img src="https://shields.io" alt="Three.js" />
-  <img src="https://shields.io" alt="SQLite" />
-  <img src="https://shields.io" alt="Kurz" />
-  <img src="https://shields.io" alt="Vercel" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="VS Code" />
-  <img src="https://shields.io" alt="Canva" />
-</p>
-
----
-
-### 🚀 Featured Projects
-
-| # | Project | Description | Tech Stack |
-| :-: | :--- | :--- | :--- |
-| 1 | **[Barakah Eggs Website](https://github.com)** | Full-stack B2B bulk egg ordering & order-tracking web app for commercial buyers (`barakah-eggs-website.vercel.app`) | HTML, CSS, JS, Node.js, Express, MongoDB |
-| 2 | **[EggX Platform (ASN Healthcare)](https://eggx.pk)** | Commercial digital egg trading & supply-chain website built for ASN Healthcare (`eggx.pk`) | HTML, CSS, JavaScript |
-| 3 | **[Kurz Split-Bill](https://github.com)** | Full-stack restaurant bill-splitter, debt simplifier, budget tracker, and CSV/analytics web app | Kurz, SQLite, HTML, CSS |
-| 4 | **[Asteroid Runner](https://github.com)** | Retro pixel-art endless runner with power-ups, unlockable skins/outfits, and a live global Top 5 leaderboard | HTML5 Canvas, JS, MongoDB, Vercel |
-| 5 | **[Dark Theme Ecommerce Store](https://github.com)** | Full-featured dark-mode storefront with category filtering, persistent cart, checkout flow, and order tracking | HTML, CSS, JavaScript |
-| 6 | **[HealScout](https://github.com)** | Healthcare symptom search and nearby clinic/hospital finder web platform | HTML, CSS, JavaScript |
-| 7 | **[HILTS Logistics Website](https://github.com)** | Multi-page corporate website built for Hilts Integrated Logistics Company Limited | HTML, CSS, JavaScript, PHP |
-| 8 | **[StoreDev Ecommerce](https://github.com)** | Responsive multi-product e-commerce store with dynamic cart management | HTML, CSS, JavaScript |
-
----
-
-### 🎯 What I Do
-
-- 🔭 Currently building **Full-Stack MERN Web Applications** & **Cross-Platform Mobile Apps**
-- 🌱 Exploring **Mobile App Development (Capacitor/Android)** and **Compiled Languages (Kurz)**
-- 💬 Ask me about **HTML, CSS, JavaScript, MongoDB, Express, Node.js, or UI/Graphic Design**
-- 📫 Reach me at: **[shayan.azfar.official@gmail.com](mailto:shayan.azfar.official@gmail.com)**
-- ⚡ Fun fact: I love turning everyday business workflows and classic arcade ideas into fast, interactive apps!
-
----
-
-<p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  <br/><br/>
-  Made with ❤️ by <b>Shayan Azfar</b>
-</p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shayanazfar&" alt="shayanazfar" /></p>
