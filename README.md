@@ -18,5 +18,8 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=ShayanAzfar&limit=5&theme=merko&combine_all_yearly_contributions=true)
 
+### 📈 Contribution Graph
+![](https://github-readme-activity-graph.vercel.app/graph?username=ShayanAzfar&theme=merko)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
