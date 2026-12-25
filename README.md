@@ -18,6 +18,9 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=ShayanAzfar&limit=5&theme=merko&combine_all_yearly_contributions=true)
 
+### 🔝 Top Repositories
+[![Repo Card](https://github-readme-stats-fast.vercel.app/api/pin/?username=ShayanAzfar&repo=Barakah-Eggs-Website&theme=merko)](https://github.com)
+
 ### 📈 Contribution Graph
 ![](https://github-readme-activity-graph.vercel.app/graph?username=ShayanAzfar&theme=merko)
 
