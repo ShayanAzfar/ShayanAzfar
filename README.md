@@ -21,9 +21,9 @@
 [![Repo Card](https://github-readme-stats-fast.vercel.app/api/pin/?username=ShayanAzfar&repo=EggX-Website&theme=tokyonight)](https://github.com/ShayanAzfar/EggX-Website)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://https://githubusercontent.com" />
-  <img alt="github contribution grid snake animation" src="https://https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://https://githubusercontent.com/ShayanAzfar/ShayanAzfar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://https://githubusercontent.com/ShayanAzfar/ShayanAzfar/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://githubusercontent.com" />
 </picture>
 
 
