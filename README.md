@@ -11,7 +11,8 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats-fast.vercel.app/api?username=ShayanAzfar&theme=merko&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=ShayanAzfar&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShayanAzfar&theme=merko&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+![](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ShayanAzfar&theme=merko&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
